@@ -1,0 +1,6 @@
+{
+  "name": "حكاية نور — لعبة القيم الإسلامية والقراءة والكتابة",
+  "description": "لعبة ثلاثية الأبعاد تعليمية لطفلة في البيت والمدرسة لتعلّم مبادئ الإسلام والقيم والأخلاق الحميدة والقراءة والكتابة العربية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
